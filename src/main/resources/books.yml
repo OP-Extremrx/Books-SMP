@@ -1,0 +1,36 @@
+# cooldown = seconds, power = damage/heal/speed, range = blocks
+CRIMSON:
+  name: Book of Crimson
+  passive: Fire immunity, melee hits ignite
+  primary: {name: Flame Wave, cooldown: 14, power: 6, range: 7}
+  secondary: {name: War Cry, cooldown: 35}
+COBALT:
+  name: Book of Cobalt
+  passive: Dolphin's grace and water breathing
+  primary: {name: Tide Dash, cooldown: 10, power: 1.8}
+  secondary: {name: Riptide Push, cooldown: 22, power: 4, range: 6}
+EMERALD:
+  name: Book of Emerald
+  passive: Regeneration below 5 hearts
+  primary: {name: Verdant Shield, cooldown: 30}
+  secondary: {name: Entangle, cooldown: 25, power: 2, range: 6}
+AMETHYST:
+  name: Book of Amethyst
+  passive: Night vision
+  primary: {name: Void Blink, cooldown: 12, range: 10}
+  secondary: {name: Void Mark, cooldown: 25, power: 4, range: 16}
+SOLAR:
+  name: Book of Solar
+  passive: Cleanses wither, blindness and darkness
+  primary: {name: Solar Pulse, cooldown: 18, power: 5, range: 6}
+  secondary: {name: Aegis, cooldown: 35, power: 6}
+OBSIDIAN:
+  name: Book of Obsidian
+  passive: 15% melee lifesteal
+  primary: {name: Grave Leech, cooldown: 16, power: 6, range: 10}
+  secondary: {name: Grave Grip, cooldown: 24, power: 3, range: 14}
+AETHER:
+  name: Book of Aether
+  passive: No fall damage
+  primary: {name: Updraft, cooldown: 12, power: 1.3}
+  secondary: {name: Gale, cooldown: 24, power: 3, range: 6}

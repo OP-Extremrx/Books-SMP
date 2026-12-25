@@ -1,0 +1,11 @@
+assign-on-first-join: true   # also needed for /shufflebooks --offline
+allow-duplicates: false      # testing only: skips owner and copy checks
+unique-types: false          # true = one holder per type (max 7 holders)
+passive-requires: HELD       # HELD or INVENTORY
+death-mode: KEEP             # KEEP (soulbound) or DROP (killer can take it)
+max-books-per-player: 2      # DROP mode pickup cap
+protection:
+  block-drop: true
+  block-containers: true     # chests, anvil, grindstone, bundles, etc.
+  block-displays: true       # item frames, armor stands, allays, pots, shelves
+disabled-worlds: []

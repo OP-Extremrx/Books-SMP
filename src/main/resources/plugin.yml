@@ -1,0 +1,19 @@
+name: BooksSMP
+version: '${project.version}'
+main: dev.bookssmp.BooksSMPPlugin
+api-version: '26.3'
+commands:
+  books:
+    description: BooksSMP commands
+    usage: /books <give|revoke|info|reload|list|togglehud>
+  shufflebooks:
+    description: Reassign random books
+    usage: /shufflebooks [--offline]
+    permission: bookssmp.admin.shuffle
+permissions:
+  bookssmp.use: {default: true}
+  bookssmp.admin.shuffle: {default: op}
+  bookssmp.admin.give: {default: op}
+  bookssmp.admin.revoke: {default: op}
+  bookssmp.admin.reload: {default: op}
+  bookssmp.admin.list: {default: op}
