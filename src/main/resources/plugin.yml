@@ -1,7 +1,7 @@
 name: BooksSMP
 version: '${project.version}'
 main: dev.bookssmp.BooksSMPPlugin
-api-version: '26.3'
+api-version: '26.2'
 commands:
   books:
     description: BooksSMP commands
