@@ -3,7 +3,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>dev.bookssmp</groupId>
   <artifactId>BooksSMP</artifactId>
-  <version>1.0.0</version>
+  <version>26.2.build.117-stable</version>
   <properties>
     <maven.compiler.release>25</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
